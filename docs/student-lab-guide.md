@@ -1,7 +1,6 @@
 # Streaming — Student Lab Guide
 
 **Real-Time Data Processing with Apache Kafka & Spark**  
-Companion to Streaming v1.0 | Platform v1.0.0 release candidate | English edition
 
 ## Before the first lab
 
